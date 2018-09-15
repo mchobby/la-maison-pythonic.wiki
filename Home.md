@@ -1,6 +1,6 @@
-![La Maison Pythonic](res/logo/la-maison-pythonic.png)
+![La-Maison-Pythonic (logo)](https://github.com/mchobby/la-maison-pythonic/blob/master/res/logo/la-maison-pythonic.png)
 
-Bienvenu sur le wiki du Projet La-Maison-Pythonic!
+Bienvenue sur le wiki technique du Projet La-Maison-Pythonic!
 
 # Configuration des blocs
 Les bloc acceptent un paramétrage JSON complémentaire dans le champ `block_config`. Celui-ci dépend du type de bloc ajouté dans le tableau de bord.
