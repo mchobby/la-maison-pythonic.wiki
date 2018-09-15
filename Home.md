@@ -2,6 +2,9 @@
 
 Bienvenue sur le wiki technique du Projet La-Maison-Pythonic!
 
+# Installation
+L'installation sur Raspberry-Pi est décrite dans le document [Installation Rapide](https://github.com/mchobby/la-maison-pythonic/blob/master/res/install-rapide.md)
+
 # Configuration des blocs
 Les bloc acceptent un paramétrage JSON complémentaire dans le champ `block_config`. Celui-ci dépend du type de bloc ajouté dans le tableau de bord.
 
