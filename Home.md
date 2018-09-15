@@ -1,0 +1,23 @@
+Welcome to the la-maison-pythonic wiki!
+
+# block_config
+## bloc SWITCH
+```
+{  "switch": { 
+     "check":"MARCHE" ,
+     "uncheck":"ARRET"
+   },
+   "action": { 
+     "checked":  { "source": "mqtt_pythonic", "topic": "maison/cave/chaufferie/cmd", "message":"MARCHE" },
+     "unchecked": {"source": "mqtt_pythonic", "topic": "maison/cave/chaufferie/cmd", "message": "ARRET" }
+   },
+   "watch" : { 
+      "source": "mqtt_pythonic", "topic": "maison/cave/chaufferie/etat" 
+   }
+}
+``` 
+Le noeud "switch" indique les messages MQTT correspondant aux états of/off, marche/arrêt, donc à l'état coché/décoché de la checkbox du SWITCH.
+
+Le noeud "action" reprend les appels MQTT à effectuer lorsque la checkbox est cochée (donc mise en marche) ou décochée (mise à l'arrêt). L'information dans `source` indique le serveur mqtt à contacter conformément au fichier de configuration `dashboard.cfg`.
+
+le noeud "watch" indique la souscription à opérer pour être alerté des modifications d'état. 
