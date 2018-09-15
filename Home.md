@@ -1,6 +1,10 @@
-Welcome to the la-maison-pythonic wiki!
+![La Maison Pythonic](res/logo/la-maison-pythonic.png)
 
-# block_config
+Bienvenu sur le wiki du Projet La-Maison-Pythonic!
+
+# Configuration des blocs
+Les bloc acceptent un paramétrage JSON complémentaire dans le champ `block_config`. Celui-ci dépend du type de bloc ajouté dans le tableau de bord.
+
 ## bloc SWITCH
 ```
 {  "switch": { 
